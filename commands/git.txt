@@ -1,0 +1,28 @@
+1) cd:-cd stands for "change directory" and is a terminal command navigate 
+       between folders on your computer .
+    ex.- cd /c/git/git_leraning
+2) ls :- show list of items.
+   ls -a :- show all items(hidden items also).
+
+3)mkdir:- Creates a new folder in a current directory .
+          mkdir <foldername>
+4)touch:- Creates a new file in a current directory.
+          touch <filename>
+5)nano:- It is file editor ,text based files only.(.txt,.md,.csv,py)
+6)rm:- It is used to delete file
+       rm <filename>
+7)rm -r:- It is used to delete folder
+          rm -r <foldername>
+8)mv:- It is used to rename file and folder.
+9)git init:- Create a new and enpty git repository in current directory.
+10)git clone:- It download a complete copy of a remote repository onto 
+               your computer.
+               git clone <repository-url>
+   url- location of remote repository/path.
+11)git status:- Show the current state of files(untracked,modified or staged).
+12) git add:- Moves files to the staging area before saving.
+              git add <filename>
+              git add <foldername>
+              git add .(for all files)
+13) git commit:- permanantly saves staged changes to repository history with a massage.
+                 git commit -m "msg"
