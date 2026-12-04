@@ -26,3 +26,5 @@
               git add .(for all files)
 13) git commit:- permanantly saves staged changes to repository history with a massage.
                  git commit -m "msg"
+14) git checkout:- version change
+15) git push :- push file local to remote
