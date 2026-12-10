@@ -1,0 +1,4 @@
+Data transformation means changing data into a suitable and consistent format for analysis.
+It helps organize data so it can be compared and understood more easily.
+It can also prepare data for calculations and charts.
+The goal is to make data ready for useful analysis.

@@ -1,0 +1,6 @@
+Data cleaning means fixing or organizing messy data 
+so it’s easier to understand and analyze,removing 
+duplicate rows or correcting misspelled names.
+Data cleaning is the process of finding and fixing or
+documenting problems in data so it can be analyzed 
+reiably. 

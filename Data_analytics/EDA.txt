@@ -1,0 +1,6 @@
+Exploratory Data Analysis (EDA) means looking 
+through data to understand what it contains.
+It helps find patterns, changes, and unusual values.
+EDA is usually done before deeper analysis.
+It helps people decide what questions to investigate 
+next.
