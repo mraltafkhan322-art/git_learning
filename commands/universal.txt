@@ -1,0 +1,30 @@
+1. Git Global
+--global is used to configure Git settings for all repositories on your computer.
+
+Example:
+git config --global user.name "Your Name"
+git config --global user.email "your@email.com"
+
+
+- Sets your username and email globally.
+- Applies to all Git repositories on your system.
+- You don't need to configure them separately for every project.
+2. Git Upstream
+Upstream refers to the remote branch that your local branch tracks or follows.
+
+Example:
+git push -u origin main
+
+
+- Connects your local main branch with the remote main branch.
+- Sets the tracking relationship.
+- After that, you can simply use git push and git pull.
+3. Git Universal
+There is no standard Git command or feature called universal.
+
+You might mean Git Universal in the context of a particular tool or workflow, but it is not an official Git concept.
+Quick Comparison
+Concept	Meaning
+Global	Applies Git configuration to all repositories
+Upstream	Tracks a remote branch
+Universal	Not a standard Git feature
