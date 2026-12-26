@@ -3,3 +3,15 @@ Data transformation means changing data into a suitable and consistent format fo
 It helps organize data so it can be compared and understood more easily.
 It can also prepare data for calculations and charts.
 The goal is to make data ready for useful analysis.
+
+Data Transformation is the process of converting data from one format, structure, or type into another format so that it becomes more useful, organized, and suitable for analysis.
+
+Example: Converting dates from 26-12-2026 to 2026-12-26.
+
+Common types of data transformation:
+1. Filtering: Removing unnecessary data.
+2. Sorting: Arranging data in order.
+3. Normalization: Converting data into a common scale.
+4. Aggregation: Combining data, such as calculating totals or averages.
+5. Encoding: Converting categorical data into numerical values.
+In short: Data transformation makes raw data clean, consistent, and ready for analysis.
