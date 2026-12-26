@@ -1,6 +1,29 @@
+DATA CLEAINING:-
 Data cleaning means fixing or organizing messy data 
 so it’s easier to understand and analyze,removing 
 duplicate rows or correcting misspelled names.
 Data cleaning is the process of finding and fixing or
 documenting problems in data so it can be analyzed 
 reiably. 
+
+Common steps in Data Cleaning
+1. Remove Duplicates: Delete repeated records.
+2. Handle Missing Values: Fill or remove blank values.
+3. Correct Errors: Fix spelling mistakes and incorrect entries.
+4. Remove Irrelevant Data: Delete unnecessary columns or rows.
+5. Standardize Data: Maintain a consistent format.
+Example
+Name	Age
+Rahul	22
+Amit	Blank
+Rahul	22
+Priya	-5
+After cleaning:
+- Remove duplicate Rahul record.
+- Handle Amit's missing age.
+- Correct Priya's invalid age after verification.
+Why is Data Cleaning important?
+- Improves data quality.
+- Makes analysis more accurate.
+- Helps generate reliable insights.
+- Prevents misleading results.
