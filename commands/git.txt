@@ -1,30 +1,136 @@
-1) cd:-cd stands for "change directory" and is a terminal command navigate 
-       between folders on your computer .
-    ex.- cd /c/git/git_leraning
-2) ls :- show list of items.
-   ls -a :- show all items(hidden items also).
+# Complete Git Commands with Definitions
 
-3)mkdir:- Creates a new folder in a current directory .
-          mkdir <foldername>
-4)touch:- Creates a new file in a current directory.
-          touch <filename>
-5)nano:- It is file editor ,text based files only.(.txt,.md,.csv,py)
-6)rm:- It is used to delete file
-       rm <filename>
-7)rm -r:- It is used to delete folder
-          rm -r <foldername>
-8)mv:- It is used to rename file and folder.
-9)git init:- Create a new and enpty git repository in current directory.
-10)git clone:- It download a complete copy of a remote repository onto 
-               your computer.
-               git clone <repository-url>
-   url- location of remote repository/path.
-11)git status:- Show the current state of files(untracked,modified or staged).
-12) git add:- Moves files to the staging area before saving.
-              git add <filename>
-              git add <foldername>
-              git add .(for all files)
-13) git commit:- permanantly saves staged changes to repository history with a massage.
-                 git commit -m "msg"
-14) git checkout:- version change
-15) git push :- push file local to remote
+## 1. Basic Git Commands
+
+1. `git --version` – Git ka installed version check karta hai.
+2. `git init` – Current folder mein naya Git repository initialize karta hai.
+3. `git clone URL` – Remote repository ko local computer par copy karta hai.
+4. `git status` – Files ki current Git status show karta hai.
+5. `git add filename` – Specific file ko staging area mein add karta hai.
+6. `git add .` – Current directory ke changes staging area mein add karta hai.
+7. `git add -A` – Repository ke all changes stage karta hai.
+8. `git commit -m "message"` – Staged changes ka snapshot save karta hai.
+9. `git log` – Complete commit history show karta hai.
+10. `git log --oneline` – Commit history short format mein show karta hai.
+11. `git show` – Latest commit ki details show karta hai.
+12. `git diff` – Unstaged changes show karta hai.
+13. `git diff --staged` – Staged changes show karta hai.
+
+## 2. Git Configuration Commands
+
+14. `git config --global user.name "Name"` – Git mein apna username set karta hai.
+15. `git config --global user.email "email"` – Git mein apna email set karta hai.
+16. `git config --list` – Git ki configured settings show karta hai.
+17. `git config --global --edit` – Global Git configuration edit karta hai.
+18. `git config --global init.defaultBranch main` – Default branch ka naam main set karta hai.
+
+## 3. File Management Commands
+
+19. `git rm filename` – File delete karke deletion stage karta hai.
+20. `git rm --cached filename` – File ko Git tracking se remove karta hai, local file rakhta hai.
+21. `git mv oldname newname` – File ko rename ya move karta hai.
+22. `git restore filename` – File ke unstaged changes discard karta hai.
+23. `git restore --staged filename` – File ko staging area se unstage karta hai.
+24. `git clean -n` – Untracked files delete karne ka preview show karta hai.
+25. `git clean -f` – Untracked files delete karta hai.
+26. `git clean -fd` – Untracked files aur directories delete karta hai.
+
+## 4. Branch Commands
+
+27. `git branch` – Local branches ki list show karta hai.
+28. `git branch branch-name` – New branch create karta hai.
+29. `git switch branch-name` – Existing branch par switch karta hai.
+30. `git switch -c branch-name` – New branch create karke switch karta hai.
+31. `git checkout branch-name` – Existing branch par switch karta hai.
+32. `git checkout -b branch-name` – New branch create karke switch karta hai.
+33. `git branch -d branch-name` – Merged branch delete karta hai.
+34. `git branch -D branch-name` – Branch ko forcefully delete karta hai.
+35. `git branch -m new-name` – Current branch ka naam change karta hai.
+36. `git branch -a` – Local aur remote-tracking branches show karta hai.
+
+## 5. Merge and Rebase Commands
+
+37. `git merge branch-name` – Specified branch ke changes current branch mein merge karta hai.
+38. `git merge --abort` – Current merge process cancel karta hai.
+39. `git rebase branch-name` – Current branch ke commits ko doosri branch ke latest commits ke upar replay karta hai.
+40. `git rebase --continue` – Conflict resolve hone ke baad rebase continue karta hai.
+41. `git rebase --abort` – Current rebase process cancel karta hai.
+42. `git cherry-pick commit-id` – Specific commit ko current branch mein apply karta hai.
+
+## 6. Remote Repository Commands
+
+43. `git remote` – Configured remote repositories ke names show karta hai.
+44. `git remote -v` – Remote repositories ke URLs show karta hai.
+45. `git remote add origin URL` – GitHub repository ko remote ke roop mein add karta hai.
+46. `git remote remove origin` – Remote repository connection remove karta hai.
+47. `git remote rename origin upstream` – Remote repository ka naam change karta hai.
+48. `git remote set-url origin URL` – Remote repository ka URL change karta hai.
+49. `git fetch` – Remote changes download karta hai bina current branch mein merge kiye.
+50. `git fetch --all` – Sabhi configured remotes se changes fetch karta hai.
+51. `git pull` – Remote changes fetch karke current branch mein integrate karta hai.
+52. `git push` – Local commits remote repository par upload karta hai.
+53. `git push origin main` – Main branch ko GitHub par push karta hai.
+54. `git push -u origin main` – Main branch push karke upstream tracking set karta hai.
+55. `git push --force-with-lease` – Remote branch ko force update karta hai, unexpected remote changes se protection ke saath.
+
+## 7. Undo and Reset Commands
+
+56. `git reset filename` – File ko staging area se unstage karta hai.
+57. `git reset --soft HEAD~1` – Latest commit undo karta hai aur changes staged rakhta hai.
+58. `git reset --mixed HEAD~1` – Latest commit undo karta hai aur changes unstaged rakhta hai.
+59. `git reset --hard HEAD~1` – Latest commit undo karke changes discard karta hai.
+60. `git revert commit-id` – Specific commit ke changes reverse karne wala new commit banata hai.
+61. `git commit --amend` – Latest commit ko modify karta hai.
+62. `git commit --amend -m "message"` – Latest commit ka message change karta hai.
+63. `git reflog` – HEAD aur branch references ki movement history show karta hai.
+
+## 8. Stash Commands
+
+64. `git stash` – Current tracked changes temporarily save karta hai.
+65. `git stash -u` – Tracked aur untracked changes stash karta hai.
+66. `git stash push -m "message"` – Message ke saath changes stash karta hai.
+67. `git stash list` – All saved stashes show karta hai.
+68. `git stash apply` – Latest stash apply karta hai aur stash ko list mein rakhta hai.
+69. `git stash pop` – Latest stash apply karke stash list se remove karta hai.
+70. `git stash drop` – Latest stash delete karta hai.
+71. `git stash clear` – All stashes delete karta hai.
+
+## 9. Tag Commands
+
+72. `git tag` – Repository ke all tags show karta hai.
+73. `git tag v1.0` – Lightweight tag create karta hai.
+74. `git tag -a v1.0 -m "Version 1.0"` – Annotated tag create karta hai.
+75. `git show v1.0` – Specific tag ki details show karta hai.
+76. `git push origin v1.0` – Specific tag remote par push karta hai.
+77. `git push origin --tags` – All local tags remote par push karta hai.
+78. `git tag -d v1.0` – Local tag delete karta hai.
+79. `git push origin --delete v1.0` – Remote tag delete karta hai.
+
+## 10. Advanced Git Commands
+
+80. `git blame filename` – File ki har line ke author aur commit details show karta hai.
+81. `git bisect start` – Bug identify karne ke liye binary search process start karta hai.
+82. `git bisect bad` – Current commit ko buggy mark karta hai.
+83. `git bisect good commit-id` – Known working commit mark karta hai.
+84. `git bisect reset` – Bisect process end karta hai.
+85. `git shortlog` – Author-wise commit summary show karta hai.
+86. `git grep "text"` – Tracked files mein specific text search karta hai.
+87. `git archive --format=zip HEAD -o project.zip` – Current commit ka ZIP archive create karta hai.
+88. `git gc` – Git repository ki internal storage optimize karta hai.
+89. `git fsck` – Git repository ke objects ki integrity check karta hai.
+90. `git submodule add URL` – Ek Git repository ke andar doosri repository add karta hai.
+91. `git worktree add ../folder branch-name` – Same repository ke liye additional working directory create karta hai.
+
+## 11. GitHub Daily Workflow
+
+92. `git init` – Project mein Git initialize karta hai.
+93. `git add .` – Project files staging area mein add karta hai.
+94. `git commit -m "Initial commit"` – First commit create karta hai.
+95. `git branch -M main` – Current branch ka naam main set karta hai.
+96. `git remote add origin URL` – GitHub repository connect karta hai.
+97. `git push -u origin main` – Project GitHub par upload karta hai.
+98. `git pull origin main` – GitHub se main branch ke latest changes laata hai.
+99. `git status` – Current project status check karta hai.
+100. `git log --oneline` – Commit history short format mein check karta hai.
+
+**Important:** `git reset --hard`, `git clean -f` aur force push jaise commands carefully use karo, kyunki ye changes ya commits lose karwa sakte hain.
