@@ -528,7 +528,7 @@ Yes. Git Merge preserves the existing commits from both branches. A merge commit
 
 Rebase replays individual commits on a new base, whereas Squash and Merge combines multiple commits into one commit on the target branch.
 
----
+
 
 # 8. Final Summary
 
